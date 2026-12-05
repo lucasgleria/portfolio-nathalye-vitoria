@@ -374,3 +374,6 @@ Contribuições são bem-vindas! Siga estas etapas:
 - **LinkedIn**: [lucasgleria](https://www.linkedin.com/in/lucasgleria/)
 - **Portfólio**: [portfolio-1s9ycepeg-lucasglerias-projects.vercel.app](https://portfolio-1s9ycepeg-lucasglerias-projects.vercel.app/)
 
+---
+
+Se este projeto te ajuda, você pode apoiar com um café: [buymeacoffee.com/lucasleria](https://buymeacoffee.com/lucasleria)
